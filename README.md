@@ -1,6 +1,6 @@
 # Policy optimization for drug like SMILES generation
 
-Code for the course project of Stanford CS238 (Autumn 2025).
+
 
 The goal is to prototype an RL-assisted iteration loop for designing LYTAC–related small-molecule/linker motifs in SMILES space, where reinforcement learning nudges a generative prior toward more drug-like and constraint-satisfying candidates.
 
@@ -28,5 +28,8 @@ This repo is intended as a drop-in optimization layer for a drug generation iter
 </p>
 
 ## Notes / disclaimer
+
+This repository is a part of ongoing research efforts in molecular modeling in the [Cui Lab](https://cuilab.stanford.edu/research),
+Stanford University and used as course project of Stanford CS238 (Autumn 2025).
 
 This is a methods prototype. QED-optimized molecules are not guaranteed to be pharmaceutically active; any generated candidates must be screened with task-specific scoring and ultimately validated experimentally. 
